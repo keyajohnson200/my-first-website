@@ -1,4 +1,14 @@
 /* style.css */
+:root{
+  --primary: #16233f;
+  --accent: #0e9c93:
+  --neutral: #f5f7fb;
+}
+body {
+  background-color: var(--neutral);
+  color: var(--primary);
+  border-bottom: 4px solid var(--accent);
+}
 *  {
     box-sizing: border-box;
    }
@@ -100,3 +110,11 @@
   }
   main { grid-area: main; }
   aside { grid-area: sidebar; }
+  body { line-height: 1.6; }
+  h1, h2, h3 {margin:0 0 8px;}
+  p     {margin: 0 0 16px; }
+  header {padding: 24px; }
+  main   { padding: 0 24px; }
+  section { margin-bottom: 48px; }
+  .cards { gap: 16px; }
+  .card { padding: 24px } 
