@@ -118,3 +118,13 @@ body {
   section { margin-bottom: 48px; }
   .cards { gap: 16px; }
   .card { padding: 24px } 
+  .error-message {
+    color: crimson;
+    font-weight: bold;
+    display: block;
+    margin-top: 8px;
+  }
+
+input.invalid, textarea.invalid {
+  border: 2px solid crimson;
+}
