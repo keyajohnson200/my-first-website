@@ -28,15 +28,41 @@
             <p>I am up to learn more about web development.</p>
         </section>
       </article>
-
       <article>  
         <section id="hobbies">
             <h3>My Hobbies</h3>
-            <ul>
+            <button id="toggle-hobbies-btn" aria-expanded="true" aria-controls="hobbies-list">
+                Hide Hobbies
+            </button>
+            <ul id="hobbies-list">
                 <li>Reading books</li>
                 <li>Gaming</li>
                 <li>Exploring new technologies</li>
             </ul>
+        </section>
+     </article>
+     <article>
+        <section id="contact">
+            <h4>Contact Me</h4>
+            <form id="contact-form" action="submit_form.php" method="POST">
+                <div>
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+                <span class="error-message" id="name-error"></span>
+                </div>
+                <div>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                <span class="error-message" id="email-error"></span>
+                </div>
+                <div>
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" required></textarea>
+                <span class="error-message" id="message-error"></span>
+                </div>
+                <br>
+                <button type="submit">Submit</button>
+            </form>
         </section>
      </article>
     </main>
@@ -45,5 +71,6 @@
         <img src="patches.jpg" 
                     alt="Patches laying down, on my lap." width="720" height="1280" title="Patches">
     </footer>
+    <script src="script.js"></script>
 </body>
 </html>
