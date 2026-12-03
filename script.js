@@ -60,3 +60,39 @@ if (isValid) {
   document.querySelector('#form-success').textContent = 'Thank you! Your message has been sent.';
   contactForm.reset();
 }
+const actionBtn = document.getElementById('action-btn');
+const statusMessage = document.getElementById('status-message');
+
+actionBtn.addEventListener('click',() => {
+  statusMessage.textContent ='Button clicked! Content updated.';
+}
+const colorInput = document.getElementById('color-input');
+const previewBox = document.getElementById('preview-box');
+
+colorInput.addEventListner('input',(event) =>) {
+  // Changes border coloror backgroundbased on whether text is entered
+  if (event.target.value.trim().length > 0) {
+    previewBox.style.backgroundColor = '#d1fae5';
+  } else {
+    previewBox.style.bakcgroundColor = '#f3f4f6';
+  }
+});
+const itemInput = document.getElementById('item-input');
+const addItemBtn = document.getElementById('add-item-btn');
+const itemList = document.getElementById('item-list');
+
+addItemBtn.addEventListener('click', () => {
+  const text = itemInput.value.trim();
+  listItem.textContent = text + ' ' ;
+
+// Bonus: Add a remove button to each item
+  const deleteBtn = document.createELement('button');
+  deleteBtn.textContent = 'Remove';
+  deleteBtn.addEventListner('click', () => {
+    listItem.remove();
+  });
+
+  listItem.appendChild(deleteBtn);
+  itemList.appendChild(listItem);
+  itemInput.value = ''; // Clear inout after adding
+});
