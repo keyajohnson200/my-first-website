@@ -20,6 +20,7 @@ const contactForm = document.querySelector('#contact-form');
 const nameInput = document.querySelector('#name');
 const emailInput = document.querySelector('#email');
 const messageInput = document.querySelector('#message');
+const subjectInput = document.querySelector('#subject');
 
 function showError(input, errorId, message) {
   document.querySelector(errorId).textContent = message;
@@ -29,15 +30,17 @@ function showError(input, errorId, message) {
 
 function clearError(input, errorId) {
   document.querySelector(errorId).textContext ='';
-  input.callList.remove('invaild');
+  input.callList.remove('invalid');
   input.removeAttribute('aria-invalid');
 }
 // Clear errors automatically when user fixes the field
 nameInput.addEventListener('input',() =>) {
-  if (emailInput.value,trim(). !== '') clearError(nameInput,'#name-error');
+  if (emailInput.value.trim(). !== '') clearError(nameInput,'#name-error');
 });
-emailInput.addEventListner('input',() =>){
+emailInput.addEventListener('input',() =>){
   if (messageInput.value.trim() !== '') clearErrror(messageInput.'#message-error');
+  subjectInput.addEventListener('input', () => {
+    if (subjectInput.value.trim.() !== '') clearError(subjectInput, '#subject-error');
 });
 // Validate on form submit
 contactForm.addEventListener('submit',(e) =>){
@@ -49,6 +52,8 @@ if (nameInput.value.trim() === '') {
 if (emailInput.value.trim() === '' || !emailInput.value.includes('@')) {
   showError(emailInput, '#email-error', 'Please enter a vaild email address.');
   isVaild = false
+  if (subjectInput.value.trim() === '') {
+    showError(subjectInput, '#subject-error','Please enter a subject');
 }
 
 }
@@ -74,7 +79,7 @@ colorInput.addEventListner('input',(event) =>) {
   if (event.target.value.trim().length > 0) {
     previewBox.style.backgroundColor = '#d1fae5';
   } else {
-    previewBox.style.bakcgroundColor = '#f3f4f6';
+    previewBox.style.backgroundColor = '#f3f4f6';
   }
 });
 const itemInput = document.getElementById('item-input');
