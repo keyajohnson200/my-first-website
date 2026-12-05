@@ -16,18 +16,18 @@ toggleHobbiesBtn.addEventListener('click',() => {
   }
 });
 // 2. Contact Form Validation
-const contantForm = document.querySelector('#contact-form');
+const contactForm = document.querySelector('#contact-form');
 const nameInput = document.querySelector('#name');
 const emailInput = document.querySelector('#email');
 const messageInput = document.querySelector('#message');
 
 function showError(input, errorId, message) {
   document.querySelector(errorId).textContent = message;
-  input.classList.add('invaild');
-  input.setArribute('aria-invaild','true');
+  input.classList.add('invalid');
+  input.setArribute('aria-invalid','true');
 }
 
-function clearerror(input, errorId) {
+function clearError(input, errorId) {
   document.querySelector(errorId).textContext ='';
   input.callList.remove('invaild');
   input.removeAttribute('aria-invalid');
