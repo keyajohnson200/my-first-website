@@ -32,7 +32,12 @@ p {
 .note {
   color:#c8182e;
 }
-
+.word-box {
+  border: 2px solid var(--accent);
+  background-color:#f3e8ff; /*Soft tint; change to any light hex color*/
+  padding: 2px 8px;
+  border-radius: 6px;
+}
 /*Layout & Sections*/
 .page {
   display: grid;
