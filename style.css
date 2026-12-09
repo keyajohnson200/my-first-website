@@ -5,9 +5,11 @@
   --neutral: #f5f7fb;
 }
     /* * means every element */
-*  {
+* {
+    margin: 0;
+    padding: 0;
     box-sizing: border-box;
-   }
+  }
 body {
   background-color: var(--neutral);
   color: var(--primary);
@@ -59,7 +61,10 @@ nav ul {
   list-style: none;
   padding: 0 24px;
 }
-
+main {
+  grid-area: main;
+  padding: 24px;
+}
 aside{
   grid-area: sidebar;
   padding: 24px;
@@ -81,7 +86,6 @@ section {
 #hero {
   background-color:#e6f4f3;
 }
-
 .hero {
   display: flex;
   flex-direction: column;
@@ -108,7 +112,6 @@ display: grid;
 grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
 gap: 16px;
 }
-
 img {
   width: 100%;
   height: auto;
@@ -125,7 +128,8 @@ img {
   .projects {
     grid-template-columns: 1fr 1fr;
   }
-} 
+}
+
 /*Form Validation*/
 .error-message {
   color:crimson;
@@ -133,7 +137,6 @@ img {
   display: block;
   margin-top: 8px;
 }
-
 input:invalid {
   border-color: 2px solid crimson;
 } 
