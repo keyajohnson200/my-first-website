@@ -1,5 +1,5 @@
 // 1. DOM Interaction: Show/Hide Hobbies List
-const toggleHobbiesBtn = document.qeurySelector('#toggle-hobbies-btn');
+const toggleHobbiesBtn = document.querySelector('#toggle-hobbies-btn');
 const hobbiesList = document.querySelector('#hobbies-list');
 
 toggleHobbiesBtn.addEventListener('click',() => { 
