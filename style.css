@@ -1,30 +1,37 @@
 /* style.css */
 :root{
-  --primary: #16233f;
-  --accent: #0e9c93;
-  --neutral: #f5f7fb;
+  --primary: #ff0000;
+  --accent: #1500ff;
+  --neutral: #fefeff;
 }
-    /* * means every element */
+
+/* * means every element */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-  }
+    }
 body {
   background-color: var(--neutral);
   color: var(--primary);
-  border-bottom: 4px solid var(--accent); 
   font-family: Inter, sans-serif;
   line-height: 1.6;
 }
   h1,h2,h3{
         font-family: 'Poppins', sans-serif;
     }
-      /* # + 6 characters = one color code. */
+
+ /* # + 6 characters = one color code. */
  h1 {
-  color:#c8182e;
+  color:#9d0315c0;
   font-size: 36px;
   margin: 0 0 16px;
+ }
+ .box {
+  border: 2px solid var(--accent);
+  background-color:#5e0a57; /*Soft tint; change to any light hex color*/
+  padding: 16px;
+  border-radius: 8px;
  }
 p {
   font-size: 18px;
@@ -32,14 +39,14 @@ p {
 }
 
 .note {
-  color:#c8182e;
+  color:#f7011e;
 }
 .word-box {
-  border: 2px solid var(--accent);
-  background-color:#f3e8ff; /*Soft tint; change to any light hex color*/
+  background-color:#00c8ff; /*Soft tint; change to any light hex color*/
   padding: 2px 8px;
   border-radius: 6px;
 }
+
 /*Layout & Sections*/
 .page {
   display: grid;
@@ -84,14 +91,16 @@ section {
 
 /*Hero Section*/
 #hero {
-  background-color:#e6f4f3;
+  background-color:#1100ff;
 }
+
 .hero {
   display: flex;
   flex-direction: column;
   align-items: center;
  min-height: 200px;
 }
+
 /*Cards & Rows*/
 .row {
   display: flex;
@@ -112,6 +121,7 @@ display: grid;
 grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
 gap: 16px;
 }
+
 img {
   width: 100%;
   height: auto;
@@ -128,8 +138,7 @@ img {
   .projects {
     grid-template-columns: 1fr 1fr;
   }
-}
-
+} 
 /*Form Validation*/
 .error-message {
   color:crimson;
@@ -142,4 +151,11 @@ input:invalid {
 } 
 textarea:invalid {
   border-color: 2px solid crimson;
+}
+section {
+  border: 4px solid var(--accent);
+  padding: 24px;
+  margin-bottom: 48px;
+  border-radius: 8px;
+  background-color:#00ffee; /*Soft tint; change to any light hex color*/
 }
