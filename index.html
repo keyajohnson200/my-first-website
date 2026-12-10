@@ -16,23 +16,12 @@
         <h1>Hi, I'm Keya Johnson</h1>
     </header>
          <nav>
-             <a href="#about">About Me</a>
-             <a href="#hobbies">My Hobbies</a>
+             <a href="AboutMe.html">About Me</a>
+             <a href="hobbies.html">My Hobbies</a>
              <a href="https://github.com" target="_blank">My GitHub</a>
-             <a href="path/myfirstwebsite.html" target="_blank">home</a>        
+             <a href="myfirstwebsite.html">home</a>
          </nav>
-        <section id="hobbies">
-            <h3>My Hobbies</h3>
-            <button id="toggle-hobbies-btn" aria-expanded="true" aria-controls="hobbies-list">
-                Hide Hobbies
-            </button>
-            <ul id="hobbies-list">
-                <li>Reading books</li>
-                <li>Gaming</li>
-                <li>Exploring new technologies</li>
-            </ul>
-        </section>
-     </article>
+    <main>
      <article>
         <section id="contact">
             <h4>Contact Me</h4>
@@ -46,6 +35,11 @@
                 <label for="email">Email:</label>
                 <input type="email" id="email" name="email" required>
                 <span class="error-message" id="email-error"></span>
+                </div>
+                <div>
+                    <label for="subject">Subject:</label>
+                    <input type="text" id="subject" name="subject" required>
+                    <span class="error-message" id="subject-error"></span>
                 </div>
                 <div>
                 <label for="message">Message:</label>
