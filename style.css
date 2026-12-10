@@ -159,3 +159,15 @@ section {
   border-radius: 8px;
   background-color:#00ffee; /*Soft tint; change to any light hex color*/
 }
+/* Desktop layout for screens wider 1200px and wider */
+@media (min-width: 1200px) {
+  .page,
+  main {
+    max-width: 1140px;
+    margin: 0 auto;
+  }
+  nav a {
+    margin: 0 1.25rem;
+    font-size: 1.1rem;
+  }
+}
