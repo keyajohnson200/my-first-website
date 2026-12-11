@@ -6,8 +6,6 @@
     <title>Home | Keya Johnson</title>
     <link rel="stylesheet" 
             href="style.css">
-    <meta name="viewport"
-         content="width=device-width,intial-scale=1.0">
     <link rel="stylesheet"
           href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Poppins:wght@400;700&display=swap">
 </head>
@@ -24,9 +22,12 @@
         <section>
             <h2>Welcome to My Website</h2>
             <p>Hello! I'm Keya Johnson, a passionate web developer.</p>
+            <p>Patches is my beloved cat.</p>
+                <img src="../image/patches.png" 
+                    alt="Patches laying down, on my lap." width="300" height="533" title="Patches">
         </section>
      <article>
-        <section id="contact">
+        <section>
             <h2>Contact Me</h2>
             <form id="contact-form" action="submit_form.php" method="POST">
                 <div>
@@ -40,9 +41,9 @@
                 <span class="error-message" id="email-error"></span>
                 </div>
                 <div>
-                    <label for="subject">Subject:</label>
-                    <input type="text" id="subject" name="subject" required>
-                    <span class="error-message" id="subject-error"></span>
+                <label for="subject">Subject:</label>
+                <input type="text" id="subject" name="subject" required>
+                <span class="error-message" id="subject-error"></span>
                 </div>
                 <div>
                 <label for="message">Message:</label>
@@ -56,11 +57,6 @@
     </main>
     <footer>
         <p>&copy; 2026 Keya Johnson. All rights reserved.</p>
-    </footer>
-    <footer>
-        <p>Patches</p>
-        <img src="patches.jpg" 
-                    alt="Patches laying down, on my lap." width="720" height="1280" title="Patches">
     </footer>
     <script src="script.js"></script>
 </body>
