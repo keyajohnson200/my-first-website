@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Me - Keya Johnson</title>
+    <title> About Me/ContactMe </title>
      <link rel="stylesheet" 
          href="style.css">
 </head>
@@ -40,6 +40,44 @@
              <div class="word-box">
                  <p>I enjoy baking cookies and cakes for my family and friends.</p>
              </div>
+        </section>
+        <section id="goals">
+             <h3>My Goals</h3>
+             <div class="word-box">
+                 <p>My goal is to become a full-stack web developer and work for a tech company.</p>
+             </div>
+             <div class="word-box">
+                 <p>I want to learn more about web development and improve my skills.</p>
+             </div>
+             <div class="word-box">
+                 <p>I want to create my own web applications and websites.</p>
+             </div>
+        </section>
+    <section>
+            <h2>Contact Me</h2>
+            <form id="contact-form" action="submit_form.php" method="POST">
+                <div>
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+                <span class="error-message" id="name-error"></span>
+                </div>
+                <div>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                <span class="error-message" id="email-error"></span>
+                </div>
+                <div>
+                <label for="subject">Subject:</label>
+                <input type="text" id="subject" name="subject" required>
+                <span class="error-message" id="subject-error"></span>
+                </div>
+                <div>
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" required></textarea>
+                <span class="error-message" id="message-error"></span>
+                </div>
+                <button type="submit">Submit</button>
+            </form>
         </section>
      </main>
      <footer>
