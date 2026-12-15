@@ -23,11 +23,12 @@
             <h2>Welcome to My Website</h2>
             <p>Hello! I'm Keya Johnson, a passionate web developer.</p>
             <p>Patches is my beloved cat.</p>
-                <img src="C:\Users\KeyaJohnson\Pictures\patches.jpg" 
+                <img src="C:\Users\KeyaJohnson\Pictures\patches.jpg"
                     alt="Patches, a cat, cuddling on the owner's lap." width="300" height="533" title="Patches">
         </section>
         <article>
             <h2>My Skills</h2>
+            <button id="toggle-skills">Toggle Skills</button>
             <ul>
                 <li>HTML</li>
                 <li>CSS</li>
@@ -35,6 +36,19 @@
                 <li>React</li>
                 <li>Node.js</li>
             </ul>
+            <script>
+                document.getElementById('toggle-skills').addEventListener('click', function() {
+                    const skillsList = document.querySelector('ul');
+                    if (skillsList.style.display === 'none') {
+                        skillsList.style.display = 'block';
+                    } else {
+                        skillsList.style.display = 'none';
+                    }
+                });
+                function toggleSkills() {
+                 document.getElementById('skills-list').classList.toggle('hidden');
+                }
+            </script>
         </article>
     </main>
     <footer>
