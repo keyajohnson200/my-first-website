@@ -22,9 +22,24 @@
         <section>
             <h2>Welcome to My Website</h2>
             <p>Hello! I'm Keya Johnson, a passionate web developer.</p>
-            <p>Patches is my beloved cat.</p>
-                <img src="C:\Users\KeyaJohnson\Pictures\patches.jpg"
-                    alt="Patches, a cat, cuddling on the owner's lap." width="300" height="533" title="Patches">
+                <h2>Patches</h2>
+            <button id="myButton">Show Patches</button> 
+        </section>
+            <img id="cat-image" src="C:\Users\KeyaJohnson\Pictures\patches.jpg"
+                 alt="Patches, a cat, cuddling on the owner's lap." width="300" height="533" title="Patches">
+          <script>
+                document.getElementById("myButton").addEventListener("click", function() {
+                const img = document.getElementById("cat-image");
+        
+                     if (img.style.display === "none") {
+                            img.style.display = "block";
+                             this.innerHTML = "Patches";
+                    } else {
+                     img.style.display = "none";
+                     this.innerHTML = "Show Patches";
+             }
+             });
+            </script>
         </section>
         <article>
             <h2>My Skills</h2>
